@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tosh1000950.github.io/world-free-library/sitemap.xml
