@@ -1895,7 +1895,8 @@ gtag('config', 'G-ZY9E6YLPBM');
       iiifUrl: "https://api.bnf.fr/fr/api-iiif-de-recuperation-des-images-de-gallica",
       officialUrl: "https://gallica.bnf.fr/",
       extraLinks: [],
-      searchUrlTemplate: "https://gallica.bnf.fr/services/engine/search/sru?operation=searchRetrieve&version=1.2&query=%28gallica%20all%20%22{q}%22%29&lang=fr&suggest=0",
+      searchUrlTemplate: "",
+      searchNote: "直接リンクは相手先の仕様で開けない（404になる）ため、公式トップから検索してください",
       searchLabel: "Gallicaで検索",
       keywords: "BnF フランス 仏語 楽譜 写本 Gallica"
     },
@@ -3299,7 +3300,7 @@ gtag('config', 'G-ZY9E6YLPBM');
         }
       } else {
         actionsHtml.push(
-          '<span class="no-search-note">直接検索URL不定のため公式から検索</span>'
+          '<span class="no-search-note">' + escapeHtml(item.searchNote || "直接検索URL不定のため公式から検索") + '</span>'
         );
       }
 
