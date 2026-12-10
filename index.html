@@ -967,6 +967,11 @@ gtag('config', 'G-ZY9E6YLPBM');
     background-color: var(--accent-green-hover);
   }
 
+  .btn-link.btn-fallback {
+    opacity: 0.75;
+    font-size: 0.85em;
+  }
+
   .btn-link.btn-secondary {
     border-color: var(--border-strong);
     color: var(--text-ink);
@@ -1405,6 +1410,9 @@ gtag('config', 'G-ZY9E6YLPBM');
             </div>
             <p class="launcher-lang-tip">
               <strong>注意：</strong>海外の図書館目録は現地語・英語で登録されているため、日本語のままでは0件になることがあります。英語・現地語・ローマ字（例：<code>Japan</code> / <code>Japon</code> / <code>Meiji</code> / <code>Tokyo</code> / <code>Nagasaki</code>）でお試しください（<a href="manual.html#launcher">検索のコツ</a>）。
+            </p>
+            <p class="launcher-lang-tip">
+              <strong>開けない時：</strong>相手先の仕様変更やロボット除けで、検索結果への直接リンクが開けないことがあります。その時は各カードの「開けない時は公式トップから〜で検索」から公式トップを開き、同じ検索語で探してください。
             </p>
             <div id="launcher-status" class="launcher-status" aria-live="polite"></div>
           </div>
@@ -3280,6 +3288,10 @@ gtag('config', 'G-ZY9E6YLPBM');
                 '「' + escapeHtml(launcherQ) + '」で' + escapeHtml(item.extraSearchLabel) + ' ↗</a>'
             );
           }
+          actionsHtml.push(
+            '<a class="btn-link btn-fallback" href="' + escapeHtml(item.officialUrl) + '" target="_blank" rel="noopener noreferrer">' +
+              '開けない時は公式トップから「' + escapeHtml(launcherQ) + '」で検索 ↗</a>'
+          );
         } else {
           actionsHtml.push(
             '<span class="no-search-note">検索ランチャーに語句を入れると直接検索可</span>'
